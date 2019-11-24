@@ -8,3 +8,4 @@ There are some clear benefits to this technique: first and foremost, it allows y
 
 ## Entities
 
+The most interesting thing about entities is that, at least in Spark, they don't actually exist: there is no class called Entity, nor are entities ever referenced in components or systems. As far as the code is concerned, they are purely conceptual.
